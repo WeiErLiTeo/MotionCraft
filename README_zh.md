@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  <a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache%202.0-blue.svg" alt="License"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MITNC--1.0-red.svg" alt="License"></a>
   <a href="https://kotlinlang.org"><img src="https://img.shields.io/badge/Kotlin-2.2.10-blue.svg?logo=kotlin" alt="Kotlin"></a>
   <a href="https://developer.android.com/jetpack/compose"><img src="https://img.shields.io/badge/UI-Jetpack%20Compose-4285F4?logo=jetpackcompose" alt="Jetpack Compose"></a>
   <a href="https://www.android.com/"><img src="https://img.shields.io/badge/Platform-Android%208.0%2B-green.svg?logo=android" alt="Platform"></a>
@@ -90,7 +90,7 @@ MotionCraft/
 ├── build.gradle.kts            # 根工程构建脚本
 ├── settings.gradle.kts         # 工程设置配置
 ├── CHANGELOG.md                # 更新日志
-├── LICENSE                     # 开源协议 (Apache 2.0)
+├── LICENSE                     # MIT + NO CLAUDE (MITNC-1.0) 协议
 ├── README_zh.md                # 简体中文说明文档
 └── README.md                   # 英文说明文档
 ```
@@ -109,4 +109,4 @@ MotionCraft/
 
 ## 开源协议
 
-本项目基于 [Apache 2.0 License](LICENSE) 协议开源。
+本项目基于 [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE) 协议发布。
