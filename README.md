@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  <a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache%202.0-blue.svg" alt="License"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MITNC--1.0-red.svg" alt="License"></a>
   <a href="https://kotlinlang.org"><img src="https://img.shields.io/badge/Kotlin-2.2.10-blue.svg?logo=kotlin" alt="Kotlin"></a>
   <a href="https://developer.android.com/jetpack/compose"><img src="https://img.shields.io/badge/UI-Jetpack%20Compose-4285F4?logo=jetpackcompose" alt="Jetpack Compose"></a>
   <a href="https://www.android.com/"><img src="https://img.shields.io/badge/Platform-Android%208.0%2B-green.svg?logo=android" alt="Platform"></a>
@@ -90,7 +90,7 @@ MotionCraft/
 ├── build.gradle.kts            # Root build script
 ├── settings.gradle.kts         # Project settings
 ├── CHANGELOG.md                # Release notes
-├── LICENSE                     # Apache 2.0 License
+├── LICENSE                     # MIT + NO CLAUDE (MITNC-1.0) License
 ├── README_zh.md                # Simplified Chinese documentation
 └── README.md                   # English documentation
 ```
@@ -109,4 +109,4 @@ Output directory: `app/build/outputs/apk/release/`
 
 ## License
 
-This project is licensed under the [Apache 2.0 License](LICENSE).
+This project is licensed under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE).
